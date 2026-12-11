@@ -19,9 +19,12 @@ a:focus-visible{outline:3px solid #064E3B;outline-offset:3px}
 .mid{max-width:42rem;text-align:center;padding-top:56px;padding-bottom:64px}
 .pulse{background:#ECFDF5;border-radius:32px;text-align:center;padding:40px 24px}
 footer{margin-top:56px;border-top:1px solid #E2E8F0}
+.skip{position:absolute;left:-999rem}.skip:focus{left:8px;top:8px;background:#fff;padding:10px}
+nav a,.btn{min-height:24px;padding-top:12px;padding-bottom:12px}
 </style></head><body>
-<nav class="w"><a class="logo" href="index.html">EduSense</a><a href="pulse.html">Student Pulse</a></nav>
-<main>
+<a class="skip" href="#main">Skip to main content</a>
+<nav class="w" aria-label="Main"><a class="logo" href="index.html">EduSense</a><a href="pulse.html">Student Pulse</a></nav>
+<main id="main" tabindex="-1">
 <section class="w hero">
 <div><h1>Empowering students of all abilities.</h1>
 <p>We envision a world where every student has the opportunity, support and resources to thrive.</p>
