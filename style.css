@@ -1,7 +1,7 @@
 :root{--bg:#fff;--tint:#ECFDF5;--deep:#064E3B;--ink:#475569;--head:#064E3B;--accent:#047857;--accent-ink:#fff;--soft:#D1FAE5;--line:#64748B;--field:#fff;--err:#9f1239}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0B1512;--tint:#10201A;--ink:#B6C4BE;--head:#ECFDF5;--accent:#34D399;--accent-ink:#052E22;--soft:#134E3A;--line:#6F8C80;--field:#0B1512;--err:#FCA5A5}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
 .w{max-width:68rem;margin:auto;padding:0 22px}
 h1,h2,.logo{color:var(--head);line-height:1.12;margin:0}
 h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:18px}h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:14px}
