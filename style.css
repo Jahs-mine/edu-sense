@@ -30,3 +30,7 @@ input[type=text],input[type=tel],input[type=email]{width:100%;font:inherit;color
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;padding-bottom:28px;border-top:1px solid var(--line)}
 @media(max-width:760px){.f .w,.f.flip .w{grid-template-columns:1fr;gap:28px}.f.flip .ic{order:0}.ic{max-width:160px}section.f{padding:60px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+.msg:empty{display:none}
+.btn[aria-busy="true"]{opacity:.7;cursor:progress}
