@@ -7,12 +7,14 @@
 <a class="skip" href="#main">Skip to main content</a>
 <nav class="w" aria-label="Main"><a class="logo" href="index.html">EduSense</a><a class="btn ghost" href="index.html">Back to home</a></nav>
 <main id="main" class="w fw" tabindex="-1"><h1>Join the waitlist</h1><p>Be among the first to use EduSense. We will contact you when it opens.</p>
+<p>All fields are required.</p>
 <form data-form="waitlist" data-done="You are on the list. Thank you!">
-<div class="hp"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="hp" aria-hidden="true" inert><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
 <div><label for="n">Full name</label><input id="n" name="name" type="text" required autocomplete="name"></div>
 <div><label for="p">Phone number</label><input id="p" name="phone" type="tel" required autocomplete="tel"></div>
 <div><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
 <button class="btn" type="submit">Join the waitlist</button>
-<div id="msg" class="msg" role="status" hidden></div></form></main>
+<div id="msg" class="msg" role="status" aria-live="polite"></div>
+</form></main>
 <footer class="w"><span class="logo">EduSense</span><span>Empowering students of all abilities.</span><span>&copy; 2026 EduSense</span></footer>
 <script src="form.js"></script></body></html>
